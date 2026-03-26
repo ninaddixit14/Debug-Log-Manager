@@ -1,0 +1,26 @@
+{
+  "name": "com.devtools.debuglogmanager",
+  "version": "1.2.0",
+  "displayName": "Debug Log Manager",
+  "description": "Scan, filter, toggle, and bulk-manage all Debug.Log / LogWarning / LogError / Assert / LogException calls across your Unity project. Supports per-type enable/disable, Assembly / Folder / File grouping, build-time stripping, scan caching, and multiple colour themes.",
+  "unity": "2020.3",
+  "unityRelease": "0f1",
+  "documentationUrl": "https://github.com/ninaddixit14/debug-log-manager#readme",
+  "changelogUrl": "https://github.com/ninaddixit14/debug-log-manager/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/ninaddixit14/debug-log-manager/blob/main/LICENSE.md",
+  "keywords": [
+    "debug",
+    "logging",
+    "editor",
+    "tools",
+    "utility",
+    "build",
+    "strip"
+  ],
+  "author": {
+    "name": "Ninad Dixit",
+    "url": "https://github.com/ninaddixit14",
+    "email": "ninaddixit14@gmail.com"
+  },
+  "type": "tool"
+}
